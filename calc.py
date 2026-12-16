@@ -6,3 +6,6 @@ def add(a, b):
 def subtract(a,b):
     return a-b
     #added subtract function
+def multiply(a,b):
+    return (a*b)
+
