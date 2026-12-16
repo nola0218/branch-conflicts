@@ -9,3 +9,8 @@ def subtract(a,b):
     #added subtract function
 def random():
     return random.randint(1, 10)
+def absolute(a):
+    return abs(a)
+def multiply(a,b):
+    return (a*b)
+
